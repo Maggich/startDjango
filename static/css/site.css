@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+p{
+    margin: 0;
+}
+.title{
+    text-align:center;
+    width: 200px;
+}
+.product_price{
+    padding-right: 80px;
+}
+.product_title{
+    margin-top: 5px;
+    padding-right: 60px;
+}
+.product_container{
+    display: flex;
+    float: left;
+    flex-wrap: wrap;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+}

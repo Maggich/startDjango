@@ -4,18 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/site.css' %}">
 </head>
 <body>
-    <h1>Список товаров</h1>
+    <h1 class='title'>Список товаров</h1>
     {% if products %}
         {% for product in products %}
-            <div>
-                <h2>{{ product.title }}</h2>
-                <p>Цена {{ product.price }} тг.</p>
-                <p>{{ product.discription }}</p>
+            <div class = 'product_container'>
+                
+                <h2 class='product_title'>{{ product.title }}</h2>
+                <p class='product_price'>Цена {{ product.price }} тг.</p>
+                <p id ='ada'>{{ product.discription }}</p>
                 {% if product.photo %}
                     <img src = "{{ product.photo.url }}" width="200">
                 {% endif %}
+                
             </div>
         {% endfor %}
     {% else %}
